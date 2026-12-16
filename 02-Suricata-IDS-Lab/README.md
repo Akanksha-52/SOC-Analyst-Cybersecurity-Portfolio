@@ -234,10 +234,6 @@ sudo journalctl -u ssh -f
 
 Purpose: Displays new SSH service log events as they occur.
 
-### SOC Analyst Conclusion
-
-The observed alert was consistent with a DHCP client identifying its hostname during network configuration. Further investigation would be required before treating it as malicious.
-
 ## 12. Important Suricata Log Files
 
 | Log file | Purpose |
